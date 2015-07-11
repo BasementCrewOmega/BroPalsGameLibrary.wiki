@@ -1,0 +1,1 @@
+This package describes the Sound package and how to use its members.
