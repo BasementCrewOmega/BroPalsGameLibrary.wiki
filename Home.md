@@ -1,8 +1,8 @@
-## Welcome to the SimpleGameLibrary wiki!
+## Welcome to the BroPalsGameLibrary wiki!
 
 This is a very small 2D game library created so that we don't have to keep rewriting the same base code over and over again for when a new project is started, setting up a skeleton to build the real game on top of.
 
-The primary class in this library is GameStateRunner, which controls the Game State system. For information on how to use Game states, go [here](https://github.com/Bro-Pals/SimpleGameLibrary/wiki/Game-States).
+The primary class in this library is GameStateRunner, which controls the Game State system. For information on how to use Game states, go [here](https://github.com/BasementCrewOmega/BroPalsGameLibrary/wiki/Game-States).
 
 Note: This wiki is for the first release of this library. This wiki will be edited to match the next version when it comes.
 
