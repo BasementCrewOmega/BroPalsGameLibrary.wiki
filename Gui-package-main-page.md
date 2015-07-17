@@ -13,7 +13,10 @@ This page describes the gui package and how to use it.
 ### Using GuiElements
 
 Gui elements are added to the game when you call their `update`, `render`, and `mouseInput `functions in the appropriate loops:
-
+ 
+    /*
+        An example using the GuiButton.
+    */
     public class TestClass extends GameState {
 
         private GuiButton guiButton;
@@ -76,4 +79,64 @@ Gui elements are added to the game when you call their `update`, `render`, and `
             }
 
         }
+    }
+
+### Using GuiGroups
+
+If you have a lot of Gui elements, it is helpful to group them into one thing so that
+it is easier to handle. You can add as many elements to a group as possible, and you
+just call 'update', 'render', and 'mouseInput' on it just like a normal GuiElement.
+
+    GuiGroup group = new GuiGroup();
+    group.addElement(element0);
+    group.addElement(element1);
+    group.addElement(element2);
+    ...
+    group.addElement(element255);
+
+### Using Guis
+
+If you have a lot of different screens in your game (and hence, GuiGroups), it is helpful to mash all GuiGroups into one place to make it easier to handle. GuiGroups can be added to Guis, and each
+added GuiGroup is given a name to be referenced by. This way you can easily enable and disable
+large amounts of GuiElements with one function call.
+
+    Gui gui = new Gui();
+    gui.addGroup("mainMenu", mainMenu);
+    gui.addGroup("inventory", inventory);
+    gui.addGroup("play", play);
+
+    gui.enableOnly("mainMenu");
+
+### Making your own GuiElements
+
+It is easy to create custom GuiElements: just extend 'GuiElement' and implement, at minimum, 'render' if your element only renders. Override 'update' and / or 'mouseInput' if your GuiElement needs that extra functionality.
+
+    /*
+        This GuiElement turns red when you hover
+        your mouse over it.
+    */
+    class CoolGuiElement extends GuiElement {
+
+        private boolean hovering;
+        
+        public CoolGuiElement(int x, int y, int w, int h) {
+            super(x, y, w, h);
+        }
+
+        @Override
+        public void update(int mouseX, int mouseY) {
+            hovering = contains(mouseX, mouseY);
+        }        
+        
+        @Override
+        public void render(Object graphicsObject) {
+            Graphics g = (Graphics)graphicsObject;
+            if (hovering) {
+                g.setColor(Color.RED);
+            } else {
+                g.setColor(Color.BLUE);
+            }
+            g.fillRect(getX(), getY(), getWidth(), getHeight());
+        }
+        
     }
