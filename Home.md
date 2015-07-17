@@ -9,7 +9,7 @@ Note: This wiki is for the first release of this library. This wiki will be edit
 Each package has a corresponding page: here is a list of such pages:
 * [animation](https://github.com/BasementCrewOmega/BroPalsGameLibrary/wiki/Animation-package-main-page) package
 * [entity](https://github.com/BasementCrewOmega/BroPalsGameLibrary/wiki/Entity-package-main-page) package
-* [gui](https://github.com/BasementCrewOmega/BroPalsGameLibrary/wiki/Gui-package-page/_edit) package
+* [gui](https://github.com/BasementCrewOmega/BroPalsGameLibrary/wiki/Gui-package-main-page) package
 * [io](https://github.com/BasementCrewOmega/BroPalsGameLibrary/wiki/IO-package-main-page) package
 * [logger](https://github.com/BasementCrewOmega/BroPalsGameLibrary/wiki/Logger-package-main-page) package
 * [math](https://github.com/BasementCrewOmega/BroPalsGameLibrary/wiki/Math-package-main-page) package
